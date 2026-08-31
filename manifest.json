@@ -1,0 +1,19 @@
+{
+  "id": "gen2_pokemon",
+  "name": "Gen 2 Pokemon for Gen 1",
+  "version": "0.1.0",
+  "api": 2,
+  "entry": "main.lua",
+  "profile": "content",
+  "category": "CONTENT",
+  "games": [
+    "gen1"
+  ],
+  "game_version": ">=0.0.0-dev <2.0.0",
+  "priority": 100,
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": [],
+  "permissions": [],
+  "description": "Adds Generation 2 Pokemon and their required moves and mechanics to Generation 1 using imported Generation 2 datasets."
+}
